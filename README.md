@@ -2,7 +2,7 @@
 
 Aplikasi manajemen keuangan personal berbasis Android yang memungkinkan pengguna mengelola **pos keuangan** (anggaran per kategori) dan mencatat **pengeluaran** secara offline.
 
-> **Tugas II — Pemrograman Mobile 1**
+> **Tugas Ujian Akhir Semester — Pemrograman Mobile 1**
 > Muhammad Daffa Fauzan · NIM 24552011140
 
 ---
