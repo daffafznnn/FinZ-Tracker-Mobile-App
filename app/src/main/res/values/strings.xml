@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">FinZ Tracker</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">FinZ Tracker</string>
+    <string name="total_saldo_label">TOTAL SISA SALDO</string>
+    <string name="pos_section_label">KANTONG POS KEUANGAN</string>
+    <string name="empty_pos">Belum ada pos keuangan.\nTekan tombol + untuk menambah.</string>
+    <string name="budget_prefix">Budget: %1$s</string>
+    <string name="user_initial">U</string>
+
+    <!-- Form Pos -->
+    <string name="form_pos_title_add">Tambah Pos Baru</string>
+    <string name="form_pos_title_edit">Edit Pos</string>
+    <string name="label_nama_pos">NAMA POS KEUANGAN</string>
+    <string name="label_budget_awal">ALOKASI BUDGET AWAL (RP)</string>
+    <string name="hint_nama_pos">e.g., Kebutuhan Komuter</string>
+    <string name="hint_nominal">0</string>
+    <string name="btn_simpan_pos">Simpan Pos</string>
+
+    <!-- Form Transaksi -->
+    <string name="form_transaksi_title">Catat Transaksi</string>
+    <string name="label_pilih_pos">PILIH POS SUMBER</string>
+    <string name="label_nominal_keluar">NOMINAL PENGELUARAN (RP)</string>
+    <string name="label_keterangan">KETERANGAN / CATATAN</string>
+    <string name="hint_keterangan">e.g., Bensin &amp; Makan Siang</string>
+    <string name="btn_kurangi_saldo">Kurangi Saldo</string>
+
+    <!-- Delete -->
+    <string name="delete_title">Hapus Pos?</string>
+    <string name="delete_message">Menghapus \"%1$s\" juga akan menghapus seluruh riwayat transaksinya. Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="delete_confirm">Hapus</string>
+    <string name="delete_cancel">Batal</string>
+
+    <string name="back_arrow">←</string>
+
+    <!-- Swipe action buttons -->
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Hapus</string>
+
+    <!-- Detail Pos -->
+    <string name="riwayat_label">RIWAYAT PENGELUARAN</string>
+    <string name="empty_transaksi">Belum ada pengeluaran tercatat.\nTekan tombol + untuk mencatat.</string>
+    <string name="fab_desc_transaksi">Catat Pengeluaran</string>
+    <string name="delete_transaksi_title">Hapus Pengeluaran?</string>
+    <string name="delete_transaksi_message">Riwayat ini akan dihapus dan saldo pos akan dikembalikan secara otomatis.</string>
+</resources>
